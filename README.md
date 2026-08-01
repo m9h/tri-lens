@@ -56,6 +56,7 @@ claims checkable:
 | [spinning-up-in-mech-interp](https://github.com/m9h/spinning-up-in-mech-interp) | the **curriculum** — 8 rungs, 6 runnable on a laptop, each ending in its own null |
 | [jacobian-lens](https://github.com/m9h/jacobian-lens) | the **research** — OLMo post-training ladder, metacognition, the Consciousness-Indicator Scorecard |
 | [tri-lens](https://github.com/m9h/tri-lens) | do **three instruments agree** about the same activation? |
+| [societies-of-thought](https://github.com/m9h/societies-of-thought) | the **adversarial replication** — rebuild a no-code/no-data paper, then try to break it |
 | [controls-and-trajectories](https://github.com/m9h/controls-and-trajectories) | the **published datasets** — nulls and developmental trajectories |
 
 Datasets: [induction-emergence-pythia](https://huggingface.co/datasets/mhough/induction-emergence-pythia) ·
